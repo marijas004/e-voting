@@ -1,0 +1,11 @@
+=========================================
+ZVANICNI REZULTATI GLASANJA
+ID Izbora: IZB_1776616240921
+Naslov: izbori2
+Ukupno obradjenih listica: 1
+=========================================
+Raspodjela glasova:
+- s3: 0 glasova
+- s1: 0 glasova
+- s2: 1 glasova
+=========================================
